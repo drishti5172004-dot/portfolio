@@ -1,0 +1,335 @@
+/* Body */
+body {
+    background: linear-gradient(60deg, rgb(255, 254, 255), rgb(251, 251, 252));
+    margin: 0;
+    padding-top: 200px;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    border: 5px solid rgb(133, 131, 139);
+    background: linear-gradient(60deg, rgb(11, 11, 27), rgb(52, 35, 112));
+    width: 100%;
+    color: rgb(75, 165, 123);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 10px;
+}
+
+/* Flex container */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+header .profile-img {
+    border-radius: 100%;
+    object-fit: cover;
+    width: 90px;
+    height: 90px;
+    margin-right: 15px;
+}
+
+.header-text {
+    flex: 1;
+}
+
+header h1 {
+    margin: 5px 0;
+    font-size: clamp(18px, 4vw, 28px); /* scales text */
+}
+
+header .tagline {
+    font-size: clamp(14px, 2.5vw, 20px);
+}
+
+/* Navigation */
+nav {
+    margin-top: 10px;
+}
+
+nav ul {
+    justify-content: center;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul a {
+    color: rgb(255, 153, 0);
+    display: block;
+    margin: 5px 15px;
+    padding: 5px;
+    font-size: clamp(16px, 3vw, 22px);
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav ul a:hover {
+    background: #1c1150;
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Hamburger */
+#menu-toggle {
+  display: none;
+}
+
+.menu-btn {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.menu-btn span {
+  width: 28px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* Marquee */
+#marqueediv {
+  background: rgb(249, 252, 252);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-content {
+  display: flex;
+  flex-shrink: 0;
+  animation: scroll 30s linear infinite;
+}
+
+.marquee-content img {
+  margin: 5px;
+  border: 2px solid white;
+  padding: 5px;
+  width: 100%;       /* responsive */
+  max-width: 400px;  /* never bigger than 400px */
+  height: auto;
+  border-radius: 10px;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+
+
+
+
+.hii h6{
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    color: darkslategrey;
+    margin: 1px;
+    border: 1px;
+    padding: 20px;
+}
+
+
+
+
+
+/* Intro (about me) */
+.hii {
+    border: 3px solid darkgray;
+    margin: 40px auto;
+    padding: 15px;
+    border-radius: 20px;
+    max-width: 1000px;
+    width: 90%;
+    background: linear-gradient(60deg, rgb(205, 230, 247),rgb(141, 206, 218));
+}
+
+.hi-text {
+    font-size: clamp(22px, 5vw, 40px);
+    color: rgb(57, 15, 124);
+    font-weight: bold;
+}
+
+.intro-text {
+    font-size: clamp(16px, 3.5vw, 24px);
+    color:rgb(41, 34, 112);
+    font-weight: bold;
+}
+
+/* Qualifications */
+.h2{
+    background:linear-gradient(60deg, rgb(8, 29, 99),rgb(134, 100, 173));
+    padding: 10px; 
+    text-align: center;
+    border-radius: 50px;
+    font-size: clamp(22px, 4vw, 40px);
+    color: whitesmoke;   
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+.hii table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+.hii td{
+    border: 1px solid rgb(16, 16, 58);
+    padding: 8px;
+    text-align: center;
+    font-size: 20px;
+    background: #ccc;
+} 
+.hii th{
+   background: darkkhaki;
+   color: #1c1150;
+   font-size: 30px;
+}
+
+/* Skills */
+ul li {
+    font-size: clamp(14px, 3vw, 24px);
+    font-weight: bold;
+    color: rgb(45, 82, 82);
+}
+
+/* Contact */
+form {
+      margin: 20px auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+      max-width: 600px;
+      width: 95%;
+      background-color: #1c1150;
+      border-radius: 15px;
+}
+label {
+      display: block;
+      margin-top: 10px;
+      color: antiquewhite;
+}
+input, textarea,select {
+      width: 550px;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 10px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+}
+input, textarea, select :hover{
+       background: linear-gradient(180deg, #f7f2f5, #969bdf);
+       transform: scale(0.9);
+       box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);  
+}
+
+/* project section */
+.project{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.project a img{
+    padding-right: 0;
+    width: 500px;
+    height: 500px;
+}
+.project h4{
+    font-size: 30px;
+    font-weight:800;
+    text-align: center;
+    color: #1c1150;
+    margin: 1px;
+    border: 1px;
+    padding: 10px;
+}
+.project p{
+    font-size: 25px;
+    text-align: center;
+    color: #007BFF;
+    margin: 1px;
+    border: 1px;
+    padding: 10px;
+}
+
+
+button {
+      margin-top: 15px;
+      padding: 12px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      width: 550px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.4s ease;
+}
+button:hover {
+       background: linear-gradient(45deg, #54f878, #3dea09);
+       transform: scale(1.1);
+       box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Footer */
+footer {
+    border: 3px solid darkgray;
+    background: rgb(171, 203, 240);
+    color: rgb(33, 48, 133);
+    padding: 20px 10px;
+    text-align: center;
+    font-size: clamp(12px, 3vw, 18px);
+}
+footer .footer-title {
+    font-size: clamp(16px, 4vw, 24px);
+    color: rgb(99, 85, 31);
+}
+
+
+@media (max-width: 768px) {
+    input, textarea,select {
+        width: 250px;
+    }
+    button {
+        width: 250px;
+    }
+    form{
+        width: 85%;
+    }
+    .project a img{
+        width: 300px;
+        height: 300px;
+    }
+    .hii h6{
+        font-size: 30px;
+    }
+    .hii td{
+        font-size: 10px;
+    }
+    .hii th{
+        font-size: 12px;
+    }
+
+    
+}
